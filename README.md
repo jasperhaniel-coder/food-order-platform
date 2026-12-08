@@ -64,4 +64,7 @@ Order totals are calculated from the database; client-submitted prices are never
 
 The menu photos are sample Unsplash downloads from my original storefront project. Their source IDs are listed in `public/images/README.md`. Replace them with approved, licensed restaurant photography before commercial use. Prices, menu items, ratings, and testimonials are sample content.
 
-**GitHub repository and live demo:** to be added after publication is approved.
+**Source code:** [GitHub repository](https://github.com/jasperhaniel-coder/food-order-platform)  
+**Live demo:** [food-order-platform-m2n4.onrender.com](https://food-order-platform-m2n4.onrender.com)  
+**API health:** [health endpoint](https://food-order-platform-m2n4.onrender.com/api/health)
+
